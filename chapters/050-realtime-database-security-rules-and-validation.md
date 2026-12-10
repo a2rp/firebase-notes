@@ -45,7 +45,7 @@ Suppose tasks are stored at `/tasks/{taskId}` and every task has an `ownerId`. E
         "tasks": {
           "$taskId": {
             ".read": "auth != null && data.child('ownerId').val() === auth.uid",
-            ".write": "auth != null && ((!data.exists() && newData.child('ownerId').val() === auth.uid) || (data.exists() && data.child('ownerId').val() === auth.uid && newData.child('ownerId').val() === auth.uid))",
+            ".write": "auth != null && ((!data.exists() && newData.child('ownerId').val() === auth.uid) || (data.exists() && data.child('ownerId').val() === auth.uid && (!newData.exists() || newData.child('ownerId').val() === auth.uid)))",
             ".validate": "newData.hasChildren(['ownerId', 'title', 'done'])",
             "ownerId": {
               ".validate": "newData.isString() && newData.val() === auth.uid"
@@ -64,7 +64,7 @@ Suppose tasks are stored at `/tasks/{taskId}` and every task has an `ownerId`. E
       }
     }
 
-The read rule checks the existing record's owner. The write rule permits a signed-in user to create a record owned by themselves or update/delete their own record without changing its owner. `newData` is null for a deletion, so the expression's create/update branches are about existing data; test the exact delete behavior you intend and keep deletion explicitly authorized. For clearer separation, production rules can define distinct paths or conditions when create, update, and delete need different policies.
+The read rule checks the existing record's owner. The write rule permits a signed-in user to create a record owned by themselves, update their own record without changing its owner, or delete their own record. The `!newData.exists()` branch handles deletion explicitly. For clearer separation, production rules can define distinct paths or conditions when create, update, and delete need different policies.
 
 The validation checks required children, types, and title length. `$other` rejects unexpected child fields. Review how null values and partial writes behave under your schema and test every operation against the emulator.
 

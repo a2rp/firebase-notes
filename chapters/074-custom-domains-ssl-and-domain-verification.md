@@ -131,3 +131,7 @@ You configured `example.com` but not `www.example.com`. Is `www` guaranteed to w
 - I retain the ownership TXT record for continued domain verification.
 - I allow for DNS propagation and asynchronous SSL provisioning.
 - I test every hostname and its canonical redirect after cutover.
+
+## References
+
+- [Connect a custom domain](https://firebase.google.com/docs/hosting/custom-domain)

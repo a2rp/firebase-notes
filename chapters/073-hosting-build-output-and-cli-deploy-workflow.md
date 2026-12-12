@@ -202,3 +202,7 @@ Before running `npm run deploy:hosting`, execute `firebase use` and confirm the 
 - A failed build prevents the deploy step from running.
 - I verify the active project, target, output files, and browser behavior.
 - I keep private credentials out of client build assets.
+
+## References
+
+- [Deploy to Firebase Hosting](https://firebase.google.com/docs/hosting/quickstart)

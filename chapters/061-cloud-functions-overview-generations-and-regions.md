@@ -169,3 +169,7 @@ Replace the example region with one compatible with your Firestore location. Log
 - I choose a generation and region based on trigger support and nearby resources.
 - I know that Functions add costs and should not replace secure direct SDK operations without a reason.
 - I test locally, deploy intentionally, and plan for duplicate events.
+
+## References
+
+- [Cloud Functions for Firebase](https://firebase.google.com/docs/functions)

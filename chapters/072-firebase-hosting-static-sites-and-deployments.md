@@ -201,3 +201,7 @@ Check that `dist/index.html` and all required assets exist before deploying. Ver
 - I preview locally, verify the project/site target, and deploy only intended resources.
 - I know a Hosting URL does not replace Firebase data security.
 - I keep secrets and private build files out of the published directory.
+
+## References
+
+- [Firebase Hosting](https://firebase.google.com/docs/hosting)

@@ -183,3 +183,7 @@ The caller must invoke the returned function when the user signs out or the feat
 - Register `onDisconnect` and await server acknowledgement before publishing online state.
 - Use server timestamps and treat presence as an approximation.
 - Protect presence paths and test cleanup behavior.
+
+## References
+
+- [Realtime Database presence](https://firebase.google.com/docs/database/web/offline-capabilities)

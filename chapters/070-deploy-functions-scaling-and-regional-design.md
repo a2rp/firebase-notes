@@ -168,3 +168,7 @@ The cap limits scaling for this endpoint; it is not authentication and does not 
 - I keep request-specific state local to the handler.
 - I use limits or queues to protect downstream services.
 - I verify project, region, deployment target, logs, and costs after release.
+
+## References
+
+- [Deploy Cloud Functions](https://firebase.google.com/docs/functions/manage-functions)

@@ -218,3 +218,7 @@ For a public endpoint, add authentication or a suitable abuse-control plan. Test
 - I validate input and authorize every sensitive action on the server.
 - I verify webhook signatures using raw bytes and a secret.
 - I account for duplicate webhook delivery and return promptly.
+
+## References
+
+- [HTTP functions](https://firebase.google.com/docs/functions/http-events)

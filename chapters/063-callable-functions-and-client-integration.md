@@ -182,3 +182,7 @@ Call it with `httpsCallable(functions, "addOne")({ value: 41 })`; the returned r
 - I read payloads from `request.data` and verified identity from `request.auth`.
 - I validate inputs and authorize resources independently.
 - I use structured callable errors and test both allowed and denied cases.
+
+## References
+
+- [Callable functions](https://firebase.google.com/docs/functions/callable)

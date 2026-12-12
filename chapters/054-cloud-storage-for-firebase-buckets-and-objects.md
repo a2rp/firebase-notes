@@ -157,3 +157,7 @@ The object path does not itself grant access. Storage Rules must protect the obj
 - Slash-separated object names create folder-like prefixes, not necessarily real directories.
 - Choose bucket location early and verify current billing/setup requirements.
 - Secure Storage objects and database metadata with their separate rules and IAM controls.
+
+## References
+
+- [Cloud Storage for Firebase](https://firebase.google.com/docs/storage)

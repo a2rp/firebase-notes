@@ -226,3 +226,7 @@ Plan a migration from `/userTasks/{uid}/{taskId}` in RTDB to `users/{uid}/tasks/
 - Use trusted tooling, stable IDs, explicit conversion, idempotency, and checkpoints.
 - Rebuild and test Rules separately for the destination product.
 - Reconcile dual writes and preserve a realistic rollback path.
+
+## References
+
+- [Choose between Firestore and Realtime Database](https://firebase.google.com/docs/database/rtdb-vs-firestore)

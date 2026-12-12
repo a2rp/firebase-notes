@@ -198,3 +198,7 @@ The deterministic path makes it straightforward to inspect one run per date and 
 - I make scheduled work bounded, observable, and safe to rerun.
 - I understand schedule timing is not an exact real-time guarantee.
 - I test job logic locally and verify production project and billing configuration before deployment.
+
+## References
+
+- [Schedule functions](https://firebase.google.com/docs/functions/schedule-functions)

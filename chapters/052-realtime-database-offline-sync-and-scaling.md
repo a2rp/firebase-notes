@@ -161,3 +161,7 @@ Rules should ensure each user can read only their notifications. For older notif
 - Narrow, limited listeners reduce downloads and fan-out.
 - Monitor connections, downloads, storage, and load against current service limits.
 - Define conflict resolution for simultaneous offline edits and use trusted logic for important decisions.
+
+## References
+
+- [Realtime Database offline capabilities](https://firebase.google.com/docs/database/web/offline-capabilities)

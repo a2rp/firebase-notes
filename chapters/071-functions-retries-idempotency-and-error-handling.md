@@ -204,3 +204,7 @@ In this example, Firestore transaction retries are handled by the SDK and the su
 - I use stable event IDs and idempotent database writes.
 - I handle uncertain external side effects with provider keys or an outbox.
 - I return/await asynchronous work, classify errors, and monitor retry patterns.
+
+## References
+
+- [Cloud Functions retries](https://firebase.google.com/docs/functions/retries)

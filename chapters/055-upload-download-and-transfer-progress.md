@@ -240,3 +240,7 @@ Storage Rules must independently require the caller's UID to match `userId`, enf
 - Wait for task completion before declaring success.
 - Download URLs are convenient but should be treated as bearer links.
 - Coordinate object uploads with database metadata and clean up partial failures.
+
+## References
+
+- [Upload files with Cloud Storage](https://firebase.google.com/docs/storage/web/upload-files)

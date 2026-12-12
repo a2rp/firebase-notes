@@ -181,3 +181,7 @@ The function derives the target path from verified auth context and uses a serve
 - I use the verified UID and separately authorize privileged actions.
 - I prefer Application Default Credentials and least-privilege runtime identities.
 - I rotate exposed keys and avoid using production credentials for local practice.
+
+## References
+
+- [Firebase Admin SDK setup](https://firebase.google.com/docs/admin/setup)

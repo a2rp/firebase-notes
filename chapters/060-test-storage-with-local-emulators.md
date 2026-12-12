@@ -217,3 +217,7 @@ The important sequence is `getStorage`, conditional emulator connection, then ex
 - I test denied requests as carefully as allowed requests.
 - I understand which Storage features the emulator does not reproduce.
 - I use staging for production-specific billing, IAM, bucket, and lifecycle checks.
+
+## References
+
+- [Storage Emulator](https://firebase.google.com/docs/emulator-suite/connect_storage)

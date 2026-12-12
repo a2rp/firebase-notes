@@ -198,3 +198,7 @@ Storage Rules must verify that the authenticated caller may read the specified u
 - A download URL is a bearer link; an SDK reference uses authenticated Rules access.
 - Direct browser downloads can require CORS, which is separate from authorization.
 - Set deliberate cache policies and release temporary browser object URLs.
+
+## References
+
+- [Cloud Storage metadata](https://firebase.google.com/docs/storage/web/file-metadata)

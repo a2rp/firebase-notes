@@ -196,3 +196,7 @@ Replace the example region with a supported location near the bucket. Test with 
 - I filter out my own function's output to avoid loops.
 - I treat trigger events as retryable and validate their data.
 - I plan explicit cleanup where event coverage is not guaranteed.
+
+## References
+
+- [Cloud Functions event triggers](https://firebase.google.com/docs/functions)

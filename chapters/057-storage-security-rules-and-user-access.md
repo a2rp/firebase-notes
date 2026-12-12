@@ -195,3 +195,7 @@ The extension is just part of the object name and can be chosen by the client. T
 - Write separate conditions for upload, update, read, and delete as needed.
 - Treat filenames and MIME types as untrusted; add backend inspection for higher risk.
 - Test positive and negative cases in the emulator, and reconcile object/database cleanup.
+
+## References
+
+- [Cloud Storage Security Rules](https://firebase.google.com/docs/storage/security)

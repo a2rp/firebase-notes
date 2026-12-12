@@ -202,3 +202,7 @@ Test this using the emulators. Create the task twice through independent tests, 
 - I know a background trigger runs after the original write.
 - I guard against self-trigger loops and duplicate deliveries.
 - I test handlers with Firestore and Functions emulators and deploy them near the database.
+
+## References
+
+- [Firestore events](https://firebase.google.com/docs/functions/firestore-events)

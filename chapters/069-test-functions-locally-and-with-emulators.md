@@ -190,3 +190,7 @@ Run these against the Functions emulator, assert both status and response JSON, 
 - I connect SDKs before making local requests.
 - I test success, invalid input, authorization failures, and event behavior.
 - I verify IAM, billing, regions, and external integrations separately in staging.
+
+## References
+
+- [Functions Emulator](https://firebase.google.com/docs/emulator-suite/connect_functions)

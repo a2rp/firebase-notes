@@ -178,3 +178,7 @@ The secret is read only in server code and is bound to this function. The respon
 - I bind secrets only to functions that require them.
 - I keep local overrides out of Git and separate environment projects.
 - I know how to rotate a credential and why removing a committed value is insufficient.
+
+## References
+
+- [Cloud Functions configuration](https://firebase.google.com/docs/functions/config-env)

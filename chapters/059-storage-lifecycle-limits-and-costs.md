@@ -149,3 +149,7 @@ Resize originals when product requirements allow, or avoid storing a derivative 
 - I planned how temporary, pending, replaced, and user-owned objects are deleted.
 - I understand lifecycle actions are asynchronous and retention settings can affect deletion.
 - I use budget alerts as signals and verify actual usage in billing reports.
+
+## References
+
+- [Cloud Storage usage and limits](https://firebase.google.com/docs/storage/usage-quotas-pricing)

@@ -202,3 +202,7 @@ Confirm that files under `/assets/` have content-hashed names and do not contain
 - I use long immutable caching only for versioned static assets.
 - I avoid public caching for private or user-specific content.
 - I verify deployed status codes, routing, and response headers.
+
+## References
+
+- [Firebase Hosting configuration](https://firebase.google.com/docs/hosting/full-config)

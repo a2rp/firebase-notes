@@ -187,3 +187,7 @@ Put these steps in a safe order: enable enforcement; initialize App Check; revie
 - I enforce upload size, type metadata, ownership, and access in Storage Rules.
 - I understand that MIME metadata is not a content safety scan.
 - I monitor App Check metrics before enforcing it and keep debug credentials out of production.
+
+## References
+
+- [Firebase App Check](https://firebase.google.com/docs/app-check)

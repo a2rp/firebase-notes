@@ -167,3 +167,7 @@ Test that an owner succeeds, another user is rejected before model invocation, o
 - [ ] I keep provider secrets in server-side secret storage.
 - [ ] I validate model output and narrowly scope tools.
 - [ ] I test privacy, errors, limits, telemetry, and costs before deployment.
+
+## References
+
+- [Genkit documentation](https://genkit.dev/docs/)

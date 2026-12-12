@@ -132,3 +132,7 @@ Why can adding a Firestore filter fix a query under owner-based rules?
 - [ ] I distinguish transient failures from permanent errors.
 - [ ] I test authorization and denial in an emulator.
 - [ ] Logs contain enough context to debug without exposing secrets or private content.
+
+## References
+
+- [Firebase support and troubleshooting](https://firebase.google.com/support)

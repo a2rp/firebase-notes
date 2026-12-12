@@ -131,3 +131,7 @@ Create a separate restricted key for any non-Firebase API that must be called fr
 - [ ] I keep service-account keys and provider secrets off clients and Git.
 - [ ] I prefer ADC/runtime identities with least-privilege IAM.
 - [ ] I know how to rotate a leak and why a Git revert alone is insufficient.
+
+## References
+
+- [Firebase API keys](https://firebase.google.com/docs/projects/api-keys)

@@ -132,3 +132,7 @@ Build a profile with sign-up, private profile data, one avatar, and account dele
 - [ ] I can test successful and denied access.
 - [ ] I can design retryable, idempotent background work.
 - [ ] I can deploy safely without exposing production credentials.
+
+## References
+
+- [Firebase documentation](https://firebase.google.com/docs)

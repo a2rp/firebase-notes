@@ -200,3 +200,7 @@ Where should a server service-account credential be placed?
 ## Course completion
 
 You have reached the end of the Firebase notes course. Revisit chapters alongside a small development project, keep emulator tests for both allowed and denied access, and review your security, privacy, monitoring, and deployment decisions before launching to real users.
+
+## References
+
+- [Firebase product documentation](https://firebase.google.com/docs)

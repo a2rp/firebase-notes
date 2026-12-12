@@ -139,3 +139,7 @@ If a moderation function uses Admin SDK, it must validate the caller's role itse
 - [ ] I test allowed and denied cases in emulators.
 - [ ] I keep credentials and user content out of logs and source control.
 - [ ] I include operational and cost-abuse threats in feature reviews.
+
+## References
+
+- [Firebase security checklist](https://firebase.google.com/support/guides/security-checklist)

@@ -152,3 +152,7 @@ Test installed/uninstalled, signed-in/out, unknown product IDs, expired links, a
 - [ ] I use HTTPS domains, verified association files, and a web fallback.
 - [ ] I validate routes and keep authorization on the server.
 - [ ] I have inventoried old URLs and migrated authentication/link-generation paths.
+
+## References
+
+- [Firebase Dynamic Links migration guide](https://firebase.google.com/support/dynamic-links-faq)

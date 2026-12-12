@@ -203,3 +203,7 @@ You are releasing a private note-taking app with Auth, Firestore, Storage attach
 - [ ] I know which topics need more practice.
 - [ ] I can test both allowed and denied behavior.
 - [ ] I can describe a safe deployment and recovery path.
+
+## References
+
+- [Firebase documentation](https://firebase.google.com/docs)

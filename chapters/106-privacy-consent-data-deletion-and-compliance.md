@@ -137,3 +137,7 @@ Write tests for each destination and for a partial failure/retry. Keep a minimal
 - [ ] I export only data belonging to the authenticated requester.
 - [ ] I delete or anonymize data across all mapped services and copies.
 - [ ] I test idempotent deletion, retries, and private export access.
+
+## References
+
+- [Firebase privacy and security](https://firebase.google.com/support/privacy)

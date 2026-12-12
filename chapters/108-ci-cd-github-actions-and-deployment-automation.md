@@ -130,3 +130,7 @@ Why should a CI deployment identity avoid the project Owner role?
 - [ ] Workflow permissions and deployment identity are limited.
 - [ ] Rollback covers both deployed code and data changes.
 - [ ] A post-deploy smoke check confirms the release works.
+
+## References
+
+- [Firebase deploy with GitHub Actions](https://firebase.google.com/docs/hosting/github-integration)

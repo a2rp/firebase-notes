@@ -174,3 +174,7 @@ Should an Admin SDK private key be included in the hosted JavaScript?
 - [ ] The browser bundle contains no Admin credentials.
 - [ ] Account deletion removes records from all relevant services.
 - [ ] Hosting preview and production targets are tested separately.
+
+## References
+
+- [Firebase documentation](https://firebase.google.com/docs)

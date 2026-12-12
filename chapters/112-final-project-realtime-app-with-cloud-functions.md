@@ -146,3 +146,7 @@ What should happen to a room listener after sign-out?
 - [ ] Functions are idempotent and avoid event loops.
 - [ ] Notifications are private and written by trusted code.
 - [ ] Emulator tests, monitoring, and staged deployment are in place.
+
+## References
+
+- [Cloud Functions for Firebase](https://firebase.google.com/docs/functions)

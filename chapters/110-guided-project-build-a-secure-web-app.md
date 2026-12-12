@@ -182,3 +182,7 @@ What is a useful cross-account security test?
 - [ ] Two-user and signed-out tests cover denied operations.
 - [ ] Sign-out clears user-specific state and listeners.
 - [ ] Production deployment follows successful review and smoke tests.
+
+## References
+
+- [Firebase Web documentation](https://firebase.google.com/docs/web/setup)

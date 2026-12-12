@@ -127,3 +127,7 @@ For administrator changes, use a trusted backend with verified role claims and a
 - [ ] I know rules do not filter Firestore queries.
 - [ ] I protect Admin SDK operations with server-side authorization.
 - [ ] I test allowed and denied cases in the Local Emulator Suite.
+
+## References
+
+- [Firebase Security Rules](https://firebase.google.com/docs/rules)

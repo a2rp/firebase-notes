@@ -146,3 +146,7 @@ Do not respond by making the database public or removing authorization checks.
 - [ ] I know budgets do not automatically act as a hard cap.
 - [ ] My monitoring shows errors, latency, and operation volume.
 - [ ] Transient retries are bounded and permanent errors are not retried.
+
+## References
+
+- [Firebase pricing and usage](https://firebase.google.com/pricing)

@@ -125,3 +125,7 @@ Your app uses Authentication, Firestore, and Cloud Messaging on Android, iOS, an
 1. Does Flutter eliminate all Android and iOS configuration? **No.** Each target can still need native platform setup.
 2. Is the Admin SDK safe to bundle in a web app? **No.** It belongs in a trusted server environment.
 3. Where should you verify whether a product supports a platform? **In the current support information for that exact Firebase product and SDK.**
+
+## References
+
+- [Firebase platforms](https://firebase.google.com/docs/web/learn-more)

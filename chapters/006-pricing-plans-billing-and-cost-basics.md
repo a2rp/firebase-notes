@@ -140,3 +140,7 @@ If measured usage is much higher, inspect retries, extra listeners, background r
 1. Is a monthly cost estimate exact? **No.** It depends on actual traffic, product rules, region, and other usage.
 2. What is the first step in estimating database reads? **Write down users, opens per user, and average reads per open, then measure a prototype.**
 3. Should an app remove security checks to reduce cost? **No.** Optimize usage while keeping appropriate protection in place.
+
+## References
+
+- [Firebase pricing plans](https://firebase.google.com/pricing)

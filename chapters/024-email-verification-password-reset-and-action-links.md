@@ -163,3 +163,7 @@ The generic message is shown after either outcome so the interface does not reve
 1. Should a password reset email contain the user's current password? **No.** It provides a secure flow to choose a new one.
 2. Can an arbitrary user-provided continue URL be trusted? **No.** Use approved destinations to avoid unsafe redirects.
 3. Is hiding a button sufficient to enforce verified email? **No.** Enforce the requirement in trusted backend logic.
+
+## References
+
+- [Email actions](https://firebase.google.com/docs/auth/web/manage-users)

@@ -166,3 +166,7 @@ Write a simple pseudocode flow that waits for Authentication initialization, the
 1. Does signing in as Alice grant access to Bob's notes? **No.** Authorization rules must decide access.
 2. Is a UID a secret? **No.** It is an identifier; rules must not rely on its obscurity.
 3. Should a backend trust a token just because it can decode it? **No.** Verify its signature and claims using the appropriate trusted library.
+
+## References
+
+- [Firebase Authentication](https://firebase.google.com/docs/auth)

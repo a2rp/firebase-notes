@@ -129,3 +129,7 @@ The exact roles and rules depend on the architecture. Keep app-user rules separa
 1. Why might a Firebase project also appear in Google Cloud? **They are connected views and tools for the same underlying project.**
 2. Does IAM replace Firestore rules? **No. They protect different actions and actors.**
 3. Do budget alerts always stop charges? **No. Treat them as notifications unless the specific control explicitly guarantees otherwise.**
+
+## References
+
+- [Firebase and Google Cloud](https://firebase.google.com/docs/projects/learn-more)

@@ -138,3 +138,7 @@ The test passes only if the unauthorized request is rejected by the rules, not m
 1. Does starting one emulator redirect every Firebase product? **No.** Configure each product you intend to emulate.
 2. Are emulators suitable as public production servers? **No.** They are designed for development and testing.
 3. Why is a demo project ID useful? **It helps prevent local test workflows from accidentally targeting a real Firebase project when configured appropriately.**
+
+## References
+
+- [Firebase Local Emulator Suite](https://firebase.google.com/docs/emulator-suite)

@@ -178,3 +178,7 @@ Avoid logging private profile data. Authentication state can guide the interface
 1. What file does FlutterFire configuration commonly generate? **`lib/firebase_options.dart`.**
 2. When should Firebase initialization finish? **Before the app starts using Firebase services, commonly before `runApp`.**
 3. Does adding a Flutter plugin secure a database? **No.** Configure and test the database rules separately.
+
+## References
+
+- [FlutterFire setup](https://firebase.google.com/docs/flutter/setup)

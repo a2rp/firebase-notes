@@ -157,3 +157,7 @@ Also test that disabled providers and invalid domains produce useful errors with
 1. Does enabling a provider implement the sign-in interface? **No.** The app must start and handle the flow.
 2. Should an OAuth secret be shipped in a mobile app? **No.** Keep confidential values in trusted configuration.
 3. Why test user cancellation? **It is a normal outcome that should return the app to a usable state.**
+
+## References
+
+- [Firebase Auth providers](https://firebase.google.com/docs/auth/web/start)

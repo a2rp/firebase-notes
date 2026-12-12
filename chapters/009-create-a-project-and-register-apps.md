@@ -140,3 +140,7 @@ The ID and package are examples. Use values that match your real project and bui
 1. What should match an Android registration? **The package/application ID of the app variant being configured.**
 2. Is a Firebase project ID a private password? **No.** It identifies the project; authorization must be enforced separately.
 3. What is a safe first test? **Run the app against the intended development project and verify both successful and denied operations.**
+
+## References
+
+- [Create a Firebase project](https://firebase.google.com/docs/web/setup)

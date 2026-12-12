@@ -157,3 +157,7 @@ You see a pull request adding `google-services.json`, the Google services plugin
 1. What does the Google services plugin do? **It makes the Firebase Android configuration available to the Android build and SDK setup.**
 2. Why use the Firebase BoM? **It aligns versions of Firebase Android libraries.**
 3. Does a successful Gradle build prove Firestore rules are safe? **No. Test the rules with allowed and denied access cases.**
+
+## References
+
+- [Firebase Android setup](https://firebase.google.com/docs/android/setup)

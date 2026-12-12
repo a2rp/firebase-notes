@@ -147,3 +147,7 @@ Client checks can be modified or bypassed by a hostile client. Backend validatio
 1. Can a Unity Android config file be used for the iOS target? **No.** Register and configure each platform target separately.
 2. Is every C++ desktop product library fully functional for shipping? **No.** Support is limited and product-specific; verify the current support matrix.
 3. Can a client authoritatively grant itself a reward? **No.** Validate valuable actions in trusted backend logic.
+
+## References
+
+- [Firebase Unity setup](https://firebase.google.com/docs/unity/setup)

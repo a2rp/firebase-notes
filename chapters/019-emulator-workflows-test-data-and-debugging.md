@@ -161,3 +161,7 @@ The tests should verify that an authenticated user can perform an allowed operat
 1. Why test denied operations? **An overly permissive rule can pass all success-only tests.**
 2. What happens if a database emulator starts without rules configured? **It may use open rules, so the test can be unsafe or misleading.**
 3. Can an Admin SDK call validate end-user Firestore rules? **No.** It uses privileged server access; use client-style test contexts for user rules.
+
+## References
+
+- [Emulator Suite connect and prototype](https://firebase.google.com/docs/emulator-suite/connect_and_prototype)

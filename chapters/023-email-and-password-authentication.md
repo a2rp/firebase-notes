@@ -172,3 +172,7 @@ The handler does not print the password or raw input. The server-side Authentica
 1. Should passwords be copied into Firestore? **No.** Let Firebase Authentication handle password credentials.
 2. Does trimming an email address prove it belongs to the user? **No.** Use an email verification flow when that proof matters.
 3. What protects private task data after sign-in? **Backend-enforced rules or trusted server authorization, not just the signed-in screen.**
+
+## References
+
+- [Password authentication](https://firebase.google.com/docs/auth/web/password-auth)

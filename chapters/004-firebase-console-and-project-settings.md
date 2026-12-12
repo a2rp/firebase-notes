@@ -132,3 +132,7 @@ Write a five-item preflight checklist for deploying a change to a Firebase proje
 1. Why verify the project ID before changing settings? **Names can be similar, and the ID helps confirm the exact environment.**
 2. Does an app configuration value make a database private? **No.** Use the database's access controls and test them.
 3. What should happen after a private key is exposed? **Treat it as compromised, revoke or rotate it, and review the affected systems and repository exposure.**
+
+## References
+
+- [Firebase console](https://firebase.google.com/docs/projects/learn-more)

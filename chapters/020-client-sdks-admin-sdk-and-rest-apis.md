@@ -130,3 +130,7 @@ The client sends a stable request ID with the invitation request. The server aut
 1. Do Admin SDK Firestore requests use client security rules? **No.** Server libraries use privileged credentials and IAM controls.
 2. Is every Firebase REST API authenticated the same way? **No.** Requirements depend on the specific API.
 3. What should you do after a timeout on a create operation? **Use bounded retry logic and deduplication or idempotency before repeating it.**
+
+## References
+
+- [Firebase Admin SDK](https://firebase.google.com/docs/admin/setup)

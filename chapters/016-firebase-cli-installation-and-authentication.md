@@ -162,3 +162,7 @@ Create a terminal checklist to run before a deployment. It must include account 
 1. Does `firebase login` create a new Firebase project? **No.** It authenticates the local CLI.
 2. Why use project IDs rather than display names for checks? **IDs identify the exact project and help avoid similarly named environments.**
 3. Should you deploy if you are unsure which project is selected? **No.** Verify account and target first.
+
+## References
+
+- [Firebase CLI reference](https://firebase.google.com/docs/cli)

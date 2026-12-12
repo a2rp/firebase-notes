@@ -116,3 +116,7 @@ This is a starting plan, not production-ready rules. Later chapters explain how 
 1. Must every Firebase app use Authentication? **No.** Public or static experiences may not need user accounts.
 2. Does registering an app automatically make all database data private? **No.** Access must be designed and protected using the product's security mechanisms.
 3. What is a good next step after reading this course map? **Learn what Firebase is and how projects, apps, and resources fit together in Chapters 002–004.**
+
+## References
+
+- [Firebase documentation](https://firebase.google.com/docs)

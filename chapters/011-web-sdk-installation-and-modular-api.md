@@ -216,3 +216,7 @@ The client can request an update, but Firestore rules must ensure the current us
 1. Why import only the functions you need? **It makes dependencies explicit and can help bundlers remove unused code.**
 2. What does `await addDoc(...)` give back? **A reference to the newly created document, including its ID.**
 3. Where should ownership be enforced? **In backend-enforced rules or trusted server logic, not only in the interface.**
+
+## References
+
+- [Firebase Web setup](https://firebase.google.com/docs/web/setup)

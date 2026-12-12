@@ -133,3 +133,7 @@ The product selection remains provisional until queries, rules, platform support
 1. Should you select a database before writing down the app's queries? **No.** Understand access patterns first.
 2. Does a user-interface check enforce ownership? **No.** Enforce access in a trusted backend control as well.
 3. Why avoid enabling every product at the beginning? **It adds configuration and operational work without solving a current requirement.**
+
+## References
+
+- [Firebase products](https://firebase.google.com/products-build)

@@ -157,3 +157,7 @@ The challenge deliberately does not deploy. Human review is useful for destructi
 1. Does the alias `prod` protect production by itself? **No.** It is a convenience label; permissions and careful targeting still matter.
 2. Why is `--project` useful in automation? **It makes the target explicit instead of relying on local active-project state.**
 3. Can `.firebaserc` contain service-account keys? **It should not.** Keep credentials separate and secure.
+
+## References
+
+- [Firebase CLI project aliases](https://firebase.google.com/docs/cli#project_aliases)

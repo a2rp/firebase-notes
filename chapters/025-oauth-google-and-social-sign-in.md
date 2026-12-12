@@ -157,3 +157,7 @@ Do not log the full error object if it can contain sensitive data. The applicati
 1. Does Google sign-in automatically make the user an administrator? **No.** Provider identity and application authorization are separate.
 2. Should the app request every provider scope? **No.** Request only what the feature needs.
 3. What should happen when a popup is closed by the user? **Return to a usable signed-out state and report cancellation clearly.**
+
+## References
+
+- [Google sign-in](https://firebase.google.com/docs/auth/web/google-signin)

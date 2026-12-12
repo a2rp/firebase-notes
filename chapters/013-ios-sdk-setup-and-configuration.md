@@ -160,3 +160,7 @@ The project ID helps identify the environment but is not a secret. Avoid logging
 1. Does one plist automatically fit all bundle IDs? **No.** Match each app target to the correct registered app configuration.
 2. Should every screen call `FirebaseApp.configure()`? **No.** Configure once during app startup.
 3. Is `FirebaseApp.configure()` an access-control rule? **No.** It initializes the SDK; product rules enforce data access.
+
+## References
+
+- [Firebase Apple platforms setup](https://firebase.google.com/docs/ios/setup)

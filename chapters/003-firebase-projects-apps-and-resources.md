@@ -151,3 +151,7 @@ The products are candidates, not an instruction to use them without checking the
 1. Can a project have both web and Android app registrations? **Yes.** They have separate platform setup details.
 2. Does an Android package name replace the Firebase project ID? **No.** They identify different things.
 3. What should you verify before deploying? **The target project and environment, the changes being deployed, and relevant security configuration.**
+
+## References
+
+- [Firebase projects](https://firebase.google.com/docs/projects/learn-more)

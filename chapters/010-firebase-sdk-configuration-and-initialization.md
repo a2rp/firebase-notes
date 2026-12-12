@@ -157,3 +157,7 @@ The import and `getStorage(app)` call belong in the same shared module as `app`.
 1. Does `initializeApp()` grant a user permission to read Firestore? **No.** Rules and the user's request determine access.
 2. Why centralize initialization? **It avoids repeated setup and makes the chosen project and service instances easier to inspect.**
 3. Is an environment variable in a web build always secret? **No.** Values bundled for a browser can be inspected by users.
+
+## References
+
+- [Firebase initialization](https://firebase.google.com/docs/web/setup)

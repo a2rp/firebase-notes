@@ -133,3 +133,7 @@ Plan a private habit tracker. Users sign in, record a daily habit, and view only
 1. Does Firebase automatically choose the correct database? **No.** You select one based on your data and access patterns.
 2. Can a mobile app safely contain an Admin private key? **No.** Keep privileged credentials on a trusted server.
 3. What should you do before choosing a product? **Write the app requirements, compare the product's model and constraints, and plan security and operations.**
+
+## References
+
+- [Firebase overview](https://firebase.google.com/docs)

@@ -138,3 +138,7 @@ Also test that signed-out access is denied and that account linking keeps access
 1. Does anonymous sign-in mean a user's data should be public? **No.** Protect it with ownership rules.
 2. What is the benefit of linking rather than signing into a new account? **The user can keep the current UID and associated guest data.**
 3. Should the app delete guest data immediately when linking fails? **No.** Explain the conflict and follow a deliberate recovery or migration flow.
+
+## References
+
+- [Anonymous authentication](https://firebase.google.com/docs/auth/web/anonymous-auth)

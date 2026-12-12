@@ -168,3 +168,7 @@ Use cursor pagination for older posts rather than reading the full collection. R
 - Avoid heavy writes to a single document or narrow key range.
 - Use usage, billing, monitoring, and query diagnostics before optimizing.
 - Use live pricing and alerts, then add operational controls because alerts do not automatically cap all spend.
+
+## References
+
+- [Firestore best practices](https://firebase.google.com/docs/firestore/best-practices)

@@ -226,3 +226,7 @@ Declare `.indexOn: ["sentAt"]` under the messages room path in the rules configu
 - Use `forEach` to preserve query order from a snapshot.
 - Add `.indexOn` for known child-field queries; it does not authorize access.
 - Use flattened paths and limits when a screen needs only a small part of the JSON tree.
+
+## References
+
+- [Realtime Database lists](https://firebase.google.com/docs/database/web/lists-of-data)

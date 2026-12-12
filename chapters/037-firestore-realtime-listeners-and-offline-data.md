@@ -239,3 +239,7 @@ The caller must invoke the returned function during cleanup. Rules must verify o
 - Snapshot metadata helps distinguish cached data and pending writes.
 - Offline cache is useful but may be incomplete; queued writes are not automatically safe for conflict-sensitive operations.
 - Persistent web cache has privacy implications, especially on shared devices.
+
+## References
+
+- [Firestore realtime listeners](https://firebase.google.com/docs/firestore/query-data/listen)

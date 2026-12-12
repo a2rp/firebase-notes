@@ -260,3 +260,7 @@ Implement each row as an emulator test using a normal authenticated or unauthent
 - Seed data with rules disabled only for fixture setup, then test through ordinary clients.
 - Use a demo project and local emulator so tests cannot damage production data.
 - Test queries and field validation as well as individual document reads.
+
+## References
+
+- [Test Security Rules with the Emulator Suite](https://firebase.google.com/docs/rules/unit-tests)

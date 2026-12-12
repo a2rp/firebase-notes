@@ -163,3 +163,7 @@ Write a safe high-level recovery plan for a guest who tries to link an email cre
 1. What stays the same after successful linking? **The Firebase user's UID.**
 2. Does matching email text prove two accounts should be merged? **No.** Verify account control and define a safe migration.
 3. Why check for another linked provider before unlinking? **To avoid removing the user's only sign-in path.**
+
+## References
+
+- [Manage users and link providers](https://firebase.google.com/docs/auth/web/account-linking)

@@ -147,3 +147,7 @@ This simple example does not implement resend timers or rate limits; use current
 1. Does a verified phone number prove a user's legal identity? **No.** It proves access to a number at that moment.
 2. Should an automated test send real SMS messages? **No.** Use documented fictional test numbers.
 3. What should the app do before requesting SMS? **Verify the app/domain, check region and quota configuration, and inform the user that a message may be sent.**
+
+## References
+
+- [Phone number authentication](https://firebase.google.com/docs/auth/web/phone-auth)

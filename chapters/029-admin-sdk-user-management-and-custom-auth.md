@@ -155,3 +155,7 @@ Design a safe flow for a company that already has a user directory and wants tho
 1. Does verifying an ID token automatically authorize every API operation? **No.** Check whether the identified user may perform the requested action.
 2. Is a custom token the same as an ID token? **No.** A custom token is exchanged by the client to obtain a Firebase session.
 3. Who should set an admin claim? **A trusted administrative backend after validating the role assignment.**
+
+## References
+
+- [Admin SDK user management](https://firebase.google.com/docs/auth/admin/manage-users)

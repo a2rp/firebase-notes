@@ -255,3 +255,7 @@ The UI should catch errors from these helpers and show the correct result. Secur
 - `updateDoc` changes selected fields and requires an existing document.
 - `deleteDoc` deletes one document, not its descendants.
 - Catch errors, validate input, and enforce access with server-side security controls.
+
+## References
+
+- [Add data to Cloud Firestore](https://firebase.google.com/docs/firestore/manage-data/add-data)

@@ -155,3 +155,7 @@ For accounting or regulated workflows, a relational database may be more suitabl
 - Use object storage for large files and store references/metadata in a database.
 - Define which system is authoritative when using multiple storage services.
 - Prototype realistic workloads and recovery before making a production decision.
+
+## References
+
+- [Choose a database in Firebase](https://firebase.google.com/docs/database/rtdb-vs-firestore)

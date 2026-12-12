@@ -214,3 +214,7 @@ Only after the transaction succeeds should the application show a confirmed resu
 - A transaction handler can run more than once; keep external side effects out of it.
 - Client transactions require network access and can fail after repeated contention.
 - Use a batch for atomic writes that do not depend on current reads.
+
+## References
+
+- [Firestore transactions](https://firebase.google.com/docs/firestore/manage-data/transactions)

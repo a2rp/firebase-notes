@@ -230,3 +230,7 @@ Before production, configure rules so only room members may read messages and on
 - `get` is one-time; `onValue` stays active until unsubscribed.
 - Listen and read at the narrowest useful path.
 - Handle errors and pending writes, and understand web offline persistence limits.
+
+## References
+
+- [Realtime Database read and write](https://firebase.google.com/docs/database/web/read-and-write)

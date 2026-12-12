@@ -217,3 +217,7 @@ Publicly published course and lesson content can be readable to everyone if that
 - Embed small bounded data that is read with its parent; use separate documents for independently queried or growing records.
 - Model around real screens, queries, permissions, and growth.
 - Subcollection cleanup, duplicated values, and authorization need explicit plans.
+
+## References
+
+- [Firestore data model](https://firebase.google.com/docs/firestore/data-model)

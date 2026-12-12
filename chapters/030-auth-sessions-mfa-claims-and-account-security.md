@@ -136,3 +136,7 @@ Create a table for ordinary users and moderators trying to read a public post, h
 1. Is a client-side role value enough to authorize an admin action? **No.** Verify a trusted claim or permission on the backend.
 2. Does MFA remove the need for secure recovery? **No.** Lost-factor recovery is part of the security design.
 3. Should tokens be written to application logs? **No.** Treat tokens as sensitive bearer credentials.
+
+## References
+
+- [Multi-factor authentication](https://firebase.google.com/docs/auth/web/multi-factor)

@@ -227,3 +227,7 @@ This is a teaching example, not a substitute for testing your complete schema. A
 - Validate fields and types, and restrict which fields may change.
 - Rules reject unauthorized queries; they do not filter returned documents.
 - Test allowed and denied cases in the Emulator Suite before deploying.
+
+## References
+
+- [Firestore Security Rules](https://firebase.google.com/docs/firestore/security/get-started)

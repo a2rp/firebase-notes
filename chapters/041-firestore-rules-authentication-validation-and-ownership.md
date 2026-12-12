@@ -221,3 +221,7 @@ Add explicit field shape and type checks before using this. Test unauthenticated
 - Validate allowed keys, field types, lengths, and immutable fields.
 - Design queries to satisfy rules; rules do not trim unauthorized results.
 - Test both successful and denied cases with the Emulator Suite.
+
+## References
+
+- [Firestore Rules conditions](https://firebase.google.com/docs/firestore/security/rules-conditions)

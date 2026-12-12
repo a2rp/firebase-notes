@@ -199,3 +199,7 @@ The storage object itself may also need migration if its path changes. Keep file
 - Make migration scripts idempotent, bounded, monitored, and resumable.
 - Update code, rules, indexes, and tests as part of the same plan.
 - Data rollback requires its own recovery process; code rollback alone is insufficient.
+
+## References
+
+- [Firestore data model](https://firebase.google.com/docs/firestore/data-model)

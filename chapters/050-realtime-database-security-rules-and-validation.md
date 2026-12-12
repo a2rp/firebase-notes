@@ -209,3 +209,7 @@ This outline requires careful delete handling because validation does not run on
 - `data` is old state and `newData` is the proposed merged state.
 - Parent grants cascade, so keep permissions narrow.
 - `.indexOn` improves query performance but does not grant access.
+
+## References
+
+- [Realtime Database Security Rules](https://firebase.google.com/docs/database/security)

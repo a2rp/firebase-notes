@@ -261,3 +261,7 @@ Rules must verify that the authenticated UID matches the note owner. The code sh
 - Keep filters and ordering consistent across pages.
 - Use count, sum, and average aggregations when only summary values are needed.
 - Aggregations are server work, do not provide live/offline results, and can scan many index entries.
+
+## References
+
+- [Firestore aggregation queries](https://firebase.google.com/docs/firestore/query-data/aggregation-queries)

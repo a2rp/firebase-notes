@@ -159,3 +159,7 @@ The exact commands and approvals depend on the database, organization, and incid
 - Restore to an isolated destination and validate before production cutover.
 - Stop faulty writes before recovery and consider later legitimate changes.
 - Protect backup artifacts and rehearse recovery procedures.
+
+## References
+
+- [Firestore import and export](https://firebase.google.com/docs/firestore/manage-data/export-import)

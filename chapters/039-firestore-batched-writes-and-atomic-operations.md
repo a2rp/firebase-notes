@@ -196,3 +196,7 @@ The operation must verify that the actor is allowed to archive this project, tha
 - Client batches may queue offline, but the server has not confirmed them until the commit completes.
 - Security Rules can validate the post-write state with `getAfter()` for client requests.
 - Server SDK writes need backend authorization and IAM because they bypass Security Rules.
+
+## References
+
+- [Firestore batched writes](https://firebase.google.com/docs/firestore/manage-data/transactions)

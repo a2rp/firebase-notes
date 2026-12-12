@@ -180,3 +180,7 @@ This plan is a starting point. The actual Security Rules and server authorizatio
 - Client SDK access, Security Rules, server libraries, and IAM have different roles.
 - Choose the database location early: it affects latency, availability, requirements, and cost, and cannot be changed in place later.
 - Design around real application queries and permissions, not only around a list of fields.
+
+## References
+
+- [Cloud Firestore](https://firebase.google.com/docs/firestore)

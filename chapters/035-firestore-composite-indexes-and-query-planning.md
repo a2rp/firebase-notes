@@ -178,3 +178,7 @@ In Standard, the query may require a composite index combining the filters and s
 - Standard requires indexes for queries and may require a composite index for combined filters and ordering.
 - Enterprise allows queries without indexes but does not automatically create indexes; unindexed scans can affect latency and cost.
 - Create indexes from actual query patterns, wait for builds, and keep setup reproducible.
+
+## References
+
+- [Firestore indexes](https://firebase.google.com/docs/firestore/query-data/indexing)

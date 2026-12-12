@@ -197,3 +197,7 @@ The room list reads only room metadata and the signed-in user's room index, then
 - Flatten paths for independent screens and queries; denormalize only with a clear source-of-truth plan.
 - Use stable keys for list items and plan access paths around the UI.
 - Security Rules must protect the tree; path obscurity is not security.
+
+## References
+
+- [Realtime Database data structure](https://firebase.google.com/docs/database/web/structure-data)

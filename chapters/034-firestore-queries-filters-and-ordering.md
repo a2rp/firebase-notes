@@ -235,3 +235,7 @@ The authenticated identity must come from Firebase Authentication state, not an 
 - Add ordering and limits for predictable, bounded screens.
 - Security Rules reject queries that could return unauthorized records; they do not filter results.
 - Query requirements can require indexes, and the needed index depends on the database edition and query shape.
+
+## References
+
+- [Firestore queries](https://firebase.google.com/docs/firestore/query-data/queries)

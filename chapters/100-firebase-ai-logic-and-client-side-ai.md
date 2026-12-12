@@ -183,3 +183,7 @@ Test ordinary text, very long text, empty input, disconnection, model refusal/er
 - [ ] I constrain prompts, validate output, and treat generated text as untrusted.
 - [ ] I minimize prompt data, explain processing, and avoid sensitive logs.
 - [ ] I add rate limits, size limits, cancellation, and graceful error handling.
+
+## References
+
+- [Firebase AI Logic](https://firebase.google.com/docs/ai-logic)

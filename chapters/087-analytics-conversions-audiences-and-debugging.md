@@ -171,3 +171,7 @@ Test that a failed API response logs no completion event. After validating this 
 - [ ] I can design an audience from a clear question, criteria, and exclusions.
 - [ ] I know how to validate event data with DebugView and platform logs.
 - [ ] I keep analytics targeting separate from authorization and financial records.
+
+## References
+
+- [Analytics events](https://firebase.google.com/docs/analytics/events)

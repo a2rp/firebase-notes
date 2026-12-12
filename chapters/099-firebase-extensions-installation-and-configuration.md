@@ -160,3 +160,7 @@ If the extension's permissions or lifecycle cannot be understood, do not install
 - [ ] I manage secrets and instance configuration safely.
 - [ ] I monitor and review updates; I know uninstall may leave artifacts.
 - [ ] I check current lifecycle notices and have an owner/migration plan.
+
+## References
+
+- [Firebase Extensions](https://firebase.google.com/docs/extensions)

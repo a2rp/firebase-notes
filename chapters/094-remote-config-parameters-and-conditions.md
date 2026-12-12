@@ -188,3 +188,7 @@ Test the default offline, the flag disabled, the flag enabled, an unsupported ap
 - [ ] I keep secrets and authorization decisions out of Remote Config.
 - [ ] I handle offline, cache, throttling, and activation timing safely.
 - [ ] I know that Remote Config can change shipped behavior but cannot ship missing code.
+
+## References
+
+- [Firebase Remote Config](https://firebase.google.com/docs/remote-config)

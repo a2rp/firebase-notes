@@ -197,3 +197,7 @@ The client validates the event type, opens the order screen, and asks the backen
 - [ ] I keep payloads small and free of secrets.
 - [ ] I process partial failures and retry transient errors safely.
 - [ ] My app re-fetches sensitive data and checks authorization after opening a notification.
+
+## References
+
+- [Send messages with Admin SDK](https://firebase.google.com/docs/cloud-messaging/send/admin-sdk)

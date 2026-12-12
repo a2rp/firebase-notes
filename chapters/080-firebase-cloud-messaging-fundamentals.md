@@ -152,3 +152,7 @@ After the tap, the app should sign the user in if needed, fetch the comment from
 - I account for different app states and platform permissions.
 - I use a trusted server to send messages and keep payloads small.
 - I treat push as a signal to fetch current authorized data, not as durable storage.
+
+## References
+
+- [Firebase Cloud Messaging](https://firebase.google.com/docs/cloud-messaging)

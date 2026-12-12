@@ -197,3 +197,7 @@ Add tests for signed-out requests, an owner reading/removing their own item, and
 - [ ] I apply authentication-based authorization rather than trusting client IDs.
 - [ ] I review schema migration compatibility and generated SDK changes.
 - [ ] I keep definitions in source control and test changes outside production first.
+
+## References
+
+- [Firebase Data Connect](https://firebase.google.com/docs/data-connect)

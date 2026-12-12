@@ -199,3 +199,7 @@ This reports events and distinct pseudonymous users for the week. It does not pr
 - [ ] I consider data location, access, retention, and deletion before sharing exports.
 - [ ] I avoid broad wildcard scans and inspect estimated query cost.
 - [ ] I distinguish analytics measurements from authoritative business records.
+
+## References
+
+- [BigQuery export for Analytics](https://firebase.google.com/docs/analytics/bigquery-export)

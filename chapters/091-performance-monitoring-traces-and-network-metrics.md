@@ -172,3 +172,7 @@ Use a fixed trace name and bounded attribute values. Test success, empty result,
 - [ ] I instrument only meaningful user-facing work and always stop traces.
 - [ ] I keep trace names and attributes stable, low-cardinality, and non-sensitive.
 - [ ] I use percentiles, breakdowns, and trends to investigate regressions.
+
+## References
+
+- [Firebase Performance Monitoring](https://firebase.google.com/docs/perf-mon)

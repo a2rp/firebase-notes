@@ -157,3 +157,7 @@ In a real team, make the review step an explicit approval or protected CI enviro
 - I promote a known build and record which commit was released.
 - I know how to inspect releases, roll back Hosting, and clean up channels.
 - I understand that Hosting rollback does not roll back Functions, rules, or data.
+
+## References
+
+- [Firebase Hosting preview channels](https://firebase.google.com/docs/hosting/test-preview-deploy)

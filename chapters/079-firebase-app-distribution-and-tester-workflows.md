@@ -180,3 +180,7 @@ In Windows PowerShell, use `$env:FIREBASE_ANDROID_APP_ID` for an environment var
 - My release notes give testers clear flows and known issues.
 - I understand platform signing and device-registration requirements.
 - I protect CI credentials, archive important builds, and account for release expiration.
+
+## References
+
+- [Firebase App Distribution](https://firebase.google.com/docs/app-distribution)

@@ -160,3 +160,7 @@ Do not send a large campaign repeatedly while diagnosing; it can spam users and 
 - [ ] I authorize sends on a trusted backend and protect registration records.
 - [ ] I troubleshoot delivery one layer at a time and redact logs.
 - [ ] I use bounded retries and remove only confirmed invalid targets.
+
+## References
+
+- [FCM security](https://firebase.google.com/docs/cloud-messaging/server-environment)

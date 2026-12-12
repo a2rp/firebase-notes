@@ -198,3 +198,7 @@ If the preference cannot be loaded, use the product's privacy-safe default rathe
 - [ ] I choose retention and deletion behavior deliberately.
 - [ ] I know account deletion may require separate Analytics and export workflows.
 - [ ] I test fresh-install and returning-user consent states.
+
+## References
+
+- [Google Analytics privacy](https://firebase.google.com/docs/analytics/configure-data-collection)

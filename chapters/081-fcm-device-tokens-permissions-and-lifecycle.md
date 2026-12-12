@@ -222,3 +222,7 @@ On the server, verify the session, derive the user ID, validate the body, and up
 - [ ] I can model multiple installations per account and enforce authenticated writes.
 - [ ] I can explain opt-out, logout, stale-record cleanup, and invalid-send cleanup.
 - [ ] I know that opening a notification must not bypass normal authentication or authorization.
+
+## References
+
+- [FCM registration tokens](https://firebase.google.com/docs/cloud-messaging/manage-tokens)

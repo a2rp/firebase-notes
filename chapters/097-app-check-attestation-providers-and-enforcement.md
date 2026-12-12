@@ -152,3 +152,7 @@ Security Rules still restrict each user's documents. Add tests that prove an aut
 - [ ] I use production providers in release builds and protect debug tokens.
 - [ ] I monitor request metrics before enforcing each service.
 - [ ] I verify App Check and user authentication on custom backend requests.
+
+## References
+
+- [Firebase App Check](https://firebase.google.com/docs/app-check)

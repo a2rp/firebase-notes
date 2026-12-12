@@ -201,3 +201,7 @@ Replace the project and secret identifiers. Verify the CPU/memory/concurrency co
 - I store secret references instead of values and limit build-time exposure.
 - I keep staging and production isolated in separate Firebase projects.
 - I can choose an instant rollback or a rebuild based on what configuration must change.
+
+## References
+
+- [App Hosting configuration](https://firebase.google.com/docs/app-hosting/configure)

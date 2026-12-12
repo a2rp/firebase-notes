@@ -164,3 +164,7 @@ Test config unavailable, old clients, new clients, and a rollback before launch.
 - [ ] I increase exposure gradually and account for delayed config fetches.
 - [ ] I keep backend contracts compatible through the rollout.
 - [ ] I can pause/rollback configuration and understand when a code fix is still required.
+
+## References
+
+- [Remote Config rollouts](https://firebase.google.com/docs/remote-config/rollouts)

@@ -158,3 +158,7 @@ Do not log `rawJson`, which could contain private user content. Add a test for v
 - [ ] I keep personal information and secrets out of reports.
 - [ ] I can verify a test report and read a stack trace.
 - [ ] I upload symbol files that match the released build.
+
+## References
+
+- [Firebase Crashlytics](https://firebase.google.com/docs/crashlytics)

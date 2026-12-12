@@ -210,3 +210,7 @@ async function saveCatalogFilter(filter) {
 - [ ] I can define a small, consistent custom event taxonomy.
 - [ ] I avoid personal/sensitive values and duplicate completion events.
 - [ ] I know how to verify events with development debug tools.
+
+## References
+
+- [Google Analytics for Firebase](https://firebase.google.com/docs/analytics)

@@ -165,3 +165,7 @@ Write thresholds for your product before a real incident. Test the process with 
 - [ ] I combine stability, performance, test, and product signals.
 - [ ] Alerts have an owner and an actionable response.
 - [ ] I can pause, fix, or continue a rollout based on user impact and verified evidence.
+
+## References
+
+- [Firebase App Quality](https://firebase.google.com/docs)

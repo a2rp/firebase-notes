@@ -236,3 +236,7 @@ Add loading, denied, unsupported, network-error, and retry states. Never put ser
 - [ ] I can test worker scope, registration, delivery, display, and click behavior.
 - [ ] I validate notification data and use safe click destinations.
 - [ ] I check current SDK APIs rather than relying on obsolete token-only examples.
+
+## References
+
+- [FCM web setup](https://firebase.google.com/docs/cloud-messaging/js/client)

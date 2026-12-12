@@ -187,3 +187,7 @@ If the app supports anonymous topic opt-in, document that policy and avoid sendi
 - [ ] I can describe the difference between app subscription and OS permission.
 - [ ] I understand that priority affects urgency but does not guarantee delivery.
 - [ ] I handle opt-out, failures, and stale installations deliberately.
+
+## References
+
+- [FCM topic messaging](https://firebase.google.com/docs/cloud-messaging/topic-messaging)

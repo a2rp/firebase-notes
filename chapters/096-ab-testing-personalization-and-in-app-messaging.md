@@ -165,3 +165,7 @@ Test both labels for screen-reader clarity, localization, and layout before publ
 - [ ] I validate variants and event instrumentation before launch.
 - [ ] I avoid early stopping, metric cherry-picking, and conflicting experiments.
 - [ ] I apply consent and privacy design to targeting and measurement.
+
+## References
+
+- [Firebase A/B Testing](https://firebase.google.com/docs/ab-testing)

@@ -141,3 +141,7 @@ Does rendering a page on the server mean every visitor can safely receive all da
 - I configure the correct repository root, branch, and region.
 - I protect the deployment branch and keep secrets out of Git.
 - I authorize server-side data access and monitor runtime and build costs.
+
+## References
+
+- [Firebase App Hosting](https://firebase.google.com/docs/app-hosting)

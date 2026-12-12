@@ -182,3 +182,7 @@ Example CLI invocation for one device is shown above; repeat or provide multiple
 - [ ] I can inspect current device/OS options and run a CLI test.
 - [ ] I choose coverage based on risk, runtime, and quota.
 - [ ] I isolate test data and keep real user data out of test artifacts.
+
+## References
+
+- [Firebase Test Lab](https://firebase.google.com/docs/test-lab)
